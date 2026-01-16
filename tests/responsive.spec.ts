@@ -27,23 +27,23 @@ test.describe('Responsive Design Tests', () => {
     await context.close();
   });
 
-  // test('TC-014: Verify Tablet Responsive Layout', async ({ browser }) => {
-  //   const context = await browser.newContext({
-  //     ...devices['iPad Pro']
-  //   });
-  //   const page = await context.newPage();
+  test('TC-014: Verify Tablet Responsive Layout', async ({ browser }) => {
+    const context = await browser.newContext({
+      ...devices['iPad Pro']
+    });
+    const page = await context.newPage();
     
-  //   const searchPage = new SearchPage(page);
-  //   const productPage = new ProductPage(page);
+    const searchPage = new SearchPage(page);
+    const productPage = new ProductPage(page);
     
-  //   await searchPage.navigate();
-  //   await searchPage.searchProduct(testData.searchTerms.wallet);
-  //   await searchPage.clickFirstResult();
+    await searchPage.navigate();
+    await searchPage.searchProduct(testData.searchTerms.wallet);
+    await searchPage.clickFirstResult();
     
-  //   await productPage.scrollToRelatedProducts();
+    await productPage.scrollToRelatedProducts();
     
-  //   await expect(productPage.relatedProductsSection).toBeVisible();
+    await expect(productPage.relatedProductsSection).toBeVisible();
     
-  //   await context.close();
-  // });
+    await context.close();
+  });
 });
