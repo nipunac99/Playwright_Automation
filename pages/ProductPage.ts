@@ -12,14 +12,24 @@ export class ProductPage {
     this.page = page;
     // Update these selectors based on actual eBay DOM
 
-    this.relatedProductsSection = page.locator(".srp-river-results, #srp-river-results, .s-item").first();
-    this.relatedProductItems = this.relatedProductsSection.locator(".related-item, .evo-item");
+    // this.relatedProductsSection = page.locator(".srp-river-results, #srp-river-results, .s-item").first();
+    this.relatedProductsSection = page
+      .locator(".x-vi-evo-main-container__botttom-panel").first();
+    // this.relatedProductItems = this.relatedProductsSection.locator(".related-item, .evo-item");
+    this.relatedProductItems = this.relatedProductsSection.locator(
+      'carousel__list'
+    );
     this.productTitle = page.locator("h1.x-item-title");
     this.productPrice = page.locator(".x-price-primary");
     this.productCategory = page.locator(".bc-nav-item");
-    
   }
-
+  async scrollToBottom() {
+    await this.page.evaluate(() => {
+      window.scrollTo(0, document.body.scrollHeight);
+    });
+    // Wait for scroll to complete and lazy loading to trigger
+    await this.page.waitForTimeout(1000);
+  }
   async scrollToRelatedProducts() {
     // await this.relatedProductsSection.scrollIntoViewIfNeeded();
 

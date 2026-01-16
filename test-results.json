@@ -63,20 +63,20 @@
   },
   "suites": [
     {
-      "title": "performance.spec.ts",
-      "file": "performance.spec.ts",
+      "title": "relatedProducts.spec.ts",
+      "file": "relatedProducts.spec.ts",
       "column": 0,
       "line": 0,
       "specs": [],
       "suites": [
         {
-          "title": "Performance Tests",
-          "file": "performance.spec.ts",
-          "line": 6,
+          "title": "Related Products Feature",
+          "file": "relatedProducts.spec.ts",
+          "line": 7,
           "column": 6,
           "specs": [
             {
-              "title": "TC-018: Verify Page Load Performance",
+              "title": "TC-001: Verify Related Products Section Displays",
               "ok": false,
               "tags": [],
               "tests": [
@@ -91,81 +91,74 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 18630,
+                      "duration": 29816,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m3000\u001b[39m\nReceived:   \u001b[31m8046\u001b[39m",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m3000\u001b[39m\nReceived:   \u001b[31m8046\u001b[39m\n    at G:\\Second_Playwright_Automation\\tests\\performance.spec.ts:22:22",
+                        "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-vi-evo-main-container__botttom-panel').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-vi-evo-main-container__botttom-panel').first() to be visible\u001b[22m\n\n    at ProductPage.scrollToRelatedProducts (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:36:39)\n    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:21:23",
                         "location": {
-                          "file": "G:\\Second_Playwright_Automation\\tests\\performance.spec.ts",
-                          "column": 22,
-                          "line": 22
+                          "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
+                          "column": 39,
+                          "line": 36
                         },
-                        "snippet": "\u001b[0m \u001b[90m 20 |\u001b[39m     \n \u001b[90m 21 |\u001b[39m     \u001b[90m// Page should load in less than 3000ms\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m     expect(loadTime)\u001b[33m.\u001b[39mtoBeLessThan(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
+                        "snippet": "\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m     \u001b[90m// await this.relatedProductsSection.scrollIntoViewIfNeeded();\u001b[39m\n \u001b[90m 35 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrelatedProductsSection\u001b[33m.\u001b[39mwaitFor({\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       state\u001b[33m:\u001b[39m \u001b[32m\"visible\"\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 38 |\u001b[39m       timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
                       },
                       "errors": [
                         {
                           "location": {
-                            "file": "G:\\Second_Playwright_Automation\\tests\\performance.spec.ts",
-                            "column": 22,
-                            "line": 22
+                            "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
+                            "column": 39,
+                            "line": 36
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: < \u001b[32m3000\u001b[39m\nReceived:   \u001b[31m8046\u001b[39m\n\n\u001b[0m \u001b[90m 20 |\u001b[39m     \n \u001b[90m 21 |\u001b[39m     \u001b[90m// Page should load in less than 3000ms\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m     expect(loadTime)\u001b[33m.\u001b[39mtoBeLessThan(\u001b[35m3000\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\performance.spec.ts:22:22\u001b[22m"
+                          "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-vi-evo-main-container__botttom-panel').first() to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m     \u001b[90m// await this.relatedProductsSection.scrollIntoViewIfNeeded();\u001b[39m\n \u001b[90m 35 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrelatedProductsSection\u001b[33m.\u001b[39mwaitFor({\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       state\u001b[33m:\u001b[39m \u001b[32m\"visible\"\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 38 |\u001b[39m       timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at ProductPage.scrollToRelatedProducts (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:36:39)\u001b[22m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:21:23\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-01-16T14:13:41.303Z",
+                      "startTime": "2026-01-16T19:06:21.133Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "screenshot",
                           "contentType": "image/png",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\performance-Performance-Te-18c6f-erify-Page-Load-Performance-chromium\\test-failed-1.png"
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-c59ed-d-Products-Section-Displays-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-c59ed-d-Products-Section-Displays-chromium\\test-failed-2.png"
                         },
                         {
                           "name": "video",
                           "contentType": "video/webm",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\performance-Performance-Te-18c6f-erify-Page-Load-Performance-chromium\\video.webm"
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-c59ed-d-Products-Section-Displays-chromium\\video-1.webm"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-c59ed-d-Products-Section-Displays-chromium\\video.webm"
                         },
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\performance-Performance-Te-18c6f-erify-Page-Load-Performance-chromium\\error-context.md"
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-c59ed-d-Products-Section-Displays-chromium\\error-context.md"
                         }
                       ],
                       "errorLocation": {
-                        "file": "G:\\Second_Playwright_Automation\\tests\\performance.spec.ts",
-                        "column": 22,
-                        "line": 22
+                        "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
+                        "column": 39,
+                        "line": 36
                       }
                     }
                   ],
                   "status": "unexpected"
                 }
               ],
-              "id": "b15d6361b2fc38288977-86092bad68111d7947cc",
-              "file": "performance.spec.ts",
-              "line": 7,
+              "id": "7efc51ec427bf7f9f268-85f5d52a72b5f27f4af2",
+              "file": "relatedProducts.spec.ts",
+              "line": 17,
               "column": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "relatedProducts.spec.ts",
-      "file": "relatedProducts.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "Related Products Feature",
-          "file": "relatedProducts.spec.ts",
-          "line": 7,
-          "column": 6,
-          "specs": [
+            },
             {
               "title": "TC-002: Verify Maximum 6 Related Products Display",
               "ok": false,
@@ -182,37 +175,47 @@
                       "workerIndex": 1,
                       "parallelIndex": 1,
                       "status": "failed",
-                      "duration": 19692,
+                      "duration": 29747,
                       "error": {
-                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:36:19",
+                        "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-vi-evo-main-container__botttom-panel').first() to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-vi-evo-main-container__botttom-panel').first() to be visible\u001b[22m\n\n    at ProductPage.scrollToRelatedProducts (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:36:39)\n    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:31:23",
                         "location": {
-                          "file": "G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts",
-                          "column": 19,
+                          "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
+                          "column": 39,
                           "line": 36
                         },
-                        "snippet": "\u001b[0m \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m     expect(count)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(testData\u001b[33m.\u001b[39mmaxRelatedProducts)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     expect(count)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m\n \u001b[90m 39 |\u001b[39m\u001b[0m"
+                        "snippet": "\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m     \u001b[90m// await this.relatedProductsSection.scrollIntoViewIfNeeded();\u001b[39m\n \u001b[90m 35 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrelatedProductsSection\u001b[33m.\u001b[39mwaitFor({\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       state\u001b[33m:\u001b[39m \u001b[32m\"visible\"\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 38 |\u001b[39m       timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
                       },
                       "errors": [
                         {
                           "location": {
-                            "file": "G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts",
-                            "column": 19,
+                            "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
+                            "column": 39,
                             "line": 36
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m\n\n\u001b[0m \u001b[90m 34 |\u001b[39m\n \u001b[90m 35 |\u001b[39m     expect(count)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(testData\u001b[33m.\u001b[39mmaxRelatedProducts)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     expect(count)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m\n \u001b[90m 39 |\u001b[39m\u001b[0m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:36:19\u001b[22m"
+                          "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-vi-evo-main-container__botttom-panel').first() to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:36\n\n\u001b[0m \u001b[90m 34 |\u001b[39m     \u001b[90m// await this.relatedProductsSection.scrollIntoViewIfNeeded();\u001b[39m\n \u001b[90m 35 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrelatedProductsSection\u001b[33m.\u001b[39mwaitFor({\n \u001b[90m    |\u001b[39m                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m       state\u001b[33m:\u001b[39m \u001b[32m\"visible\"\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 38 |\u001b[39m       timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 39 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at ProductPage.scrollToRelatedProducts (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:36:39)\u001b[22m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:31:23\u001b[22m"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-01-16T14:13:41.278Z",
+                      "startTime": "2026-01-16T19:06:21.100Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "screenshot",
                           "contentType": "image/png",
                           "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-81c28--6-Related-Products-Display-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-81c28--6-Related-Products-Display-chromium\\test-failed-2.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-81c28--6-Related-Products-Display-chromium\\video-1.webm"
                         },
                         {
                           "name": "video",
@@ -226,8 +229,8 @@
                         }
                       ],
                       "errorLocation": {
-                        "file": "G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts",
-                        "column": 19,
+                        "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
+                        "column": 39,
                         "line": 36
                       }
                     }
@@ -239,282 +242,6 @@
               "file": "relatedProducts.spec.ts",
               "line": 26,
               "column": 7
-            },
-            {
-              "title": "TC-003: Verify Related Products Same Category",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 2,
-                      "parallelIndex": 0,
-                      "status": "timedOut",
-                      "duration": 33188,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
-                            "column": 47,
-                            "line": 80
-                          },
-                          "message": "Error: locator.textContent: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.bc-nav-item').last()\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:80\n\n\u001b[0m \u001b[90m 78 |\u001b[39m\n \u001b[90m 79 |\u001b[39m   \u001b[36masync\u001b[39m getMainProductCategory()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[33mstring\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 80 |\u001b[39m     \u001b[36mreturn\u001b[39m (\u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductCategory\u001b[33m.\u001b[39mlast()\u001b[33m.\u001b[39mtextContent()) \u001b[33m||\u001b[39m \u001b[32m\"\"\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 81 |\u001b[39m   }\n \u001b[90m 82 |\u001b[39m\n \u001b[90m 83 |\u001b[39m   \u001b[36masync\u001b[39m areImagesLoaded()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[33mboolean\u001b[39m\u001b[33m>\u001b[39m {\u001b[0m\n\u001b[2m    at ProductPage.getMainProductCategory (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:80:47)\u001b[22m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:44:44\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-01-16T14:14:03.144Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "screenshot",
-                          "contentType": "image/png",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-3fc20-ated-Products-Same-Category-chromium\\test-failed-1.png"
-                        },
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-3fc20-ated-Products-Same-Category-chromium\\video.webm"
-                        },
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-3fc20-ated-Products-Same-Category-chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "7efc51ec427bf7f9f268-4d6e50f575ccd38f131d",
-              "file": "relatedProducts.spec.ts",
-              "line": 40,
-              "column": 7
-            },
-            {
-              "title": "TC-004: Verify Price Range Validation",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 3,
-                      "parallelIndex": 1,
-                      "status": "timedOut",
-                      "duration": 32992,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
-                            "column": 47,
-                            "line": 75
-                          },
-                          "message": "Error: locator.textContent: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.x-price-primary')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:75\n\n\u001b[0m \u001b[90m 73 |\u001b[39m\n \u001b[90m 74 |\u001b[39m   \u001b[36masync\u001b[39m getMainProductPrice()\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[33mnumber\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 75 |\u001b[39m     \u001b[36mconst\u001b[39m priceText \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mproductPrice\u001b[33m.\u001b[39mtextContent()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 76 |\u001b[39m     \u001b[36mreturn\u001b[39m parseFloat(priceText\u001b[33m?\u001b[39m\u001b[33m.\u001b[39mreplace(\u001b[35m/[^0-9.]/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"\"\u001b[39m) \u001b[33m||\u001b[39m \u001b[32m\"0\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m   }\n \u001b[90m 78 |\u001b[39m\u001b[0m\n\u001b[2m    at ProductPage.getMainProductPrice (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:75:47)\u001b[22m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:56:41\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-01-16T14:14:04.254Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "screenshot",
-                          "contentType": "image/png",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-cd12c-rify-Price-Range-Validation-chromium\\test-failed-1.png"
-                        },
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-cd12c-rify-Price-Range-Validation-chromium\\video.webm"
-                        },
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-cd12c-rify-Price-Range-Validation-chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "7efc51ec427bf7f9f268-700ff46523df1ea88739",
-              "file": "relatedProducts.spec.ts",
-              "line": 52,
-              "column": 7
-            },
-            {
-              "title": "TC-008: Verify Product Click Navigation",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 4,
-                      "parallelIndex": 0,
-                      "status": "timedOut",
-                      "duration": 32998,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "G:\\Second_Playwright_Automation\\pages\\ProductPage.ts",
-                            "column": 47,
-                            "line": 70
-                          },
-                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.srp-river-results, #srp-river-results, .s-item').first().locator('.related-item, .evo-item').first()\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\ProductPage.ts:70\n\n\u001b[0m \u001b[90m 68 |\u001b[39m\n \u001b[90m 69 |\u001b[39m   \u001b[36masync\u001b[39m clickRelatedProduct(index\u001b[33m:\u001b[39m number) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mrelatedProductItems\u001b[33m.\u001b[39mnth(index)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m\"networkidle\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 72 |\u001b[39m   }\n \u001b[90m 73 |\u001b[39m\u001b[0m\n\u001b[2m    at ProductPage.clickRelatedProduct (G:\\Second_Playwright_Automation\\pages\\ProductPage.ts:70:47)\u001b[22m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\relatedProducts.spec.ts:76:23\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-01-16T14:14:39.281Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "screenshot",
-                          "contentType": "image/png",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-8e0e1-fy-Product-Click-Navigation-chromium\\test-failed-1.png"
-                        },
-                        {
-                          "name": "video",
-                          "contentType": "video/webm",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-8e0e1-fy-Product-Click-Navigation-chromium\\video.webm"
-                        },
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\relatedProducts-Related-Pr-8e0e1-fy-Product-Click-Navigation-chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "7efc51ec427bf7f9f268-8eb4cf67142902470704",
-              "file": "relatedProducts.spec.ts",
-              "line": 69,
-              "column": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "title": "responsive.spec.ts",
-      "file": "responsive.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [],
-      "suites": [
-        {
-          "title": "Responsive Design Tests",
-          "file": "responsive.spec.ts",
-          "line": 6,
-          "column": 6,
-          "specs": [
-            {
-              "title": "TC-013: Verify Mobile Responsive Layout",
-              "ok": false,
-              "tags": [],
-              "tests": [
-                {
-                  "timeout": 30000,
-                  "annotations": [],
-                  "expectedStatus": "passed",
-                  "projectId": "chromium",
-                  "projectName": "chromium",
-                  "results": [
-                    {
-                      "workerIndex": 5,
-                      "parallelIndex": 1,
-                      "status": "timedOut",
-                      "duration": 30444,
-                      "error": {
-                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
-                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                      },
-                      "errors": [
-                        {
-                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
-                        },
-                        {
-                          "location": {
-                            "file": "G:\\Second_Playwright_Automation\\pages\\SearchPage.ts",
-                            "column": 26,
-                            "line": 21
-                          },
-                          "message": "Error: locator.fill: Test ended.\nCall log:\n\u001b[2m  - waiting for locator('#gh-ac')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\SearchPage.ts:21\n\n\u001b[0m \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m   \u001b[36masync\u001b[39m searchProduct(productName\u001b[33m:\u001b[39m string) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchBox\u001b[33m.\u001b[39mfill(productName)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msearchButton\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m\"load\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\u001b[0m\n\u001b[2m    at SearchPage.searchProduct (G:\\Second_Playwright_Automation\\pages\\SearchPage.ts:21:26)\u001b[22m\n\u001b[2m    at G:\\Second_Playwright_Automation\\tests\\responsive.spec.ts:17:22\u001b[22m"
-                        }
-                      ],
-                      "stdout": [],
-                      "stderr": [],
-                      "retry": 0,
-                      "startTime": "2026-01-16T14:14:40.140Z",
-                      "annotations": [],
-                      "attachments": [
-                        {
-                          "name": "screenshot",
-                          "contentType": "image/png",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\responsive-Responsive-Desi-ce8c8-fy-Mobile-Responsive-Layout-chromium\\test-failed-1.png"
-                        },
-                        {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "G:\\Second_Playwright_Automation\\test-results\\responsive-Responsive-Desi-ce8c8-fy-Mobile-Responsive-Layout-chromium\\error-context.md"
-                        }
-                      ]
-                    }
-                  ],
-                  "status": "unexpected"
-                }
-              ],
-              "id": "e0223b006feb3d306446-dd64d5a0ec82ef212e0f",
-              "file": "responsive.spec.ts",
-              "line": 7,
-              "column": 7
             }
           ]
         }
@@ -523,11 +250,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-01-16T14:13:38.805Z",
-    "duration": 93971.878,
+    "startTime": "2026-01-16T19:06:18.442Z",
+    "duration": 33540.657,
     "expected": 0,
     "skipped": 0,
-    "unexpected": 6,
+    "unexpected": 2,
     "flaky": 0
   }
 }

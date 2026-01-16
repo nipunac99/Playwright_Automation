@@ -10,7 +10,7 @@ export class SearchPage {
     this.page = page;
     this.searchBox = page.locator("#gh-ac");
     this.searchButton = page.locator("#gh-search-btn");
-    this.searchResults = page.locator(".tourtip__host");
+    this.searchResults = page.locator(".srp-results");
   }
 
   async navigate() {
@@ -27,7 +27,7 @@ export class SearchPage {
 
   async clickFirstResult() {
     await this.page.waitForLoadState("load");
-    await this.searchResults.first().click();
+    await this.searchResults.first().locator('a.s-card__link').first().click();
     await this.page.waitForLoadState("load");
 
     // await this.page.waitForLoadState("networkidle");
